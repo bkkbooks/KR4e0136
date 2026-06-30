@@ -1,0 +1,128 @@
+canonical_identifier: bkk:krp/KR4e0136/WYG/v1
+canonical_location: https://kanripo.org/bkk/KR4e0136/WYG/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 古城集
+  date: '2015-08-25 00:21:39.334441'
+  source:
+    repository: kanripo
+    path: KR4e0136
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4e0136_000-WYG.yaml, hash: 'sha256:0aa7634b612edb7512c9715a8751209519c9825e3d0ae11bf4d01a94af5c5ae8'}
+  - {seq: 1, filename: KR4e0136_001-WYG.yaml, hash: 'sha256:746d18d55af78853883ae53dd546901d115f9e31bce922add803d9aa42964329'}
+  - {seq: 2, filename: KR4e0136_002-WYG.yaml, hash: 'sha256:234edc0bd669bb9787a69dd5481d74143f4cd9596765f43521d01ea5652beb88'}
+  - {seq: 3, filename: KR4e0136_003-WYG.yaml, hash: 'sha256:d390c421a0fb5cbeeb15597ebf7838e41fa397d253ab7f20df1d5d0386263501'}
+  - {seq: 4, filename: KR4e0136_004-WYG.yaml, hash: 'sha256:30a6b973c4d49ef3fa0ae1b6feca57757e5b54fb687af1a733bf0be22c7ceab9'}
+  - {seq: 5, filename: KR4e0136_005-WYG.yaml, hash: 'sha256:c728ca7d9fde759d35e4249bbf3df4ff7b75883680c3a2eddee447cdf9034684'}
+  - {seq: 6, filename: KR4e0136_006-WYG.yaml, hash: 'sha256:bbee5fd2e1fad9ba00dbe1dc867158f64dd13358c6104d7651fb63c3fb54e728'}
+  - {seq: 7, filename: KR4e0136_007-WYG.yaml, hash: 'sha256:f08d69e439869dc79e7a83097c92c82cdaac7692253b6f19215fd7c6a37f1bb3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4e0136_000-WYG.markers.yaml, hash: 'sha256:4a08797503f4c1810009d3742d3a3b41f54846815db6ee589bce0bf08108ce62'}
+  - {seq: 1, role: markers, filename: assets/KR4e0136_001-WYG.markers.yaml, hash: 'sha256:21966d6ce5d8b509709a061ec6e03a02cb09f587339e2e87826bde4e99d13375'}
+  - {seq: 2, role: markers, filename: assets/KR4e0136_002-WYG.markers.yaml, hash: 'sha256:f4309c68535fb4cc036186e3487e88acf026b835c3f43df071b53bffe7d0011d'}
+  - {seq: 3, role: markers, filename: assets/KR4e0136_003-WYG.markers.yaml, hash: 'sha256:892f9bdc121523f84290b1eb76174f4adf19e453892978ecdb02478eb802a7b7'}
+  - {seq: 4, role: markers, filename: assets/KR4e0136_004-WYG.markers.yaml, hash: 'sha256:649a4f23dbf3e35f97a9b3f44dce4d95aa35576bfad919298b61a38c35136f0f'}
+  - {seq: 5, role: markers, filename: assets/KR4e0136_005-WYG.markers.yaml, hash: 'sha256:d7e794c03bdd727dfad9d33ef6ac21fcf1d0a7acb784c8387379faae8851c048'}
+  - {seq: 6, role: markers, filename: assets/KR4e0136_006-WYG.markers.yaml, hash: 'sha256:1dbfb8b488c3122dc0c8d1b7167cd54bbfe9252b04212df3da6f7318792685c3'}
+  - {seq: 7, role: markers, filename: assets/KR4e0136_007-WYG.markers.yaml, hash: 'sha256:a552618cb88ae866bca6f8505e59dc60bc40e9da60fa4065d425ef3168750b1e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4e0136_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 437
+  label: 御題張吉古城集
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR4e0136_WYG_000-2a
+    span:
+    - body
+    - 437
+    - 752
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4e0136_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 8612
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4e0136_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 10866
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4e0136_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 10005
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4e0136_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 24536
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4e0136_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 13823
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4e0136_WYG_006-1a
+    span:
+    - body
+    - 0
+    - 12545
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4e0136_WYG_007-1a
+    span:
+    - body
+    - 0
+    - 10419
+  label: 補遺
+  type: section
+  level: 1
+hash: sha256:13866adf4c9a76632d362d0dc37ef63e0d938c0a96c535d84ac6bbde7a39fb66

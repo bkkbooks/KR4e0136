@@ -1,0 +1,134 @@
+canonical_identifier: bkk:krp/KR4e0136/v1
+canonical_location: https://kanripo.org/bkk/KR4e0136/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 古城集
+  date: '2015-08-25 00:21:39.334441'
+  source:
+    repository: kanripo
+    path: KR4e0136
+  base_edition: WYG
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: WYG
+  label: 【四庫全書・文淵閣】
+assets:
+  parts:
+  - {seq: 0, filename: KR4e0136_000.yaml, hash: 'sha256:768764d0d12c92f30ae03868aba9aad35c3ad6515ac95bb9689c6e2a6e74ce20'}
+  - {seq: 1, filename: KR4e0136_001.yaml, hash: 'sha256:64e42aedabfb9528623049f7e8f66a19edb7cb519673a777767b25e3f4a275b1'}
+  - {seq: 2, filename: KR4e0136_002.yaml, hash: 'sha256:696f08c683eebf8c52958d11ec858e61d7e6d847a1563a048456a7603b02df9b'}
+  - {seq: 3, filename: KR4e0136_003.yaml, hash: 'sha256:0ec94f96fc73d63cfae187e104e1848dc790201d09c3b069633c02af8735a22f'}
+  - {seq: 4, filename: KR4e0136_004.yaml, hash: 'sha256:17f28c06fc46d354be980fedc41df911a01267ee1c72b40197df890bdc53799d'}
+  - {seq: 5, filename: KR4e0136_005.yaml, hash: 'sha256:693a3a90b10541cd8fb6252722ea94f5cf65df679b02819e8f60f6723a701030'}
+  - {seq: 6, filename: KR4e0136_006.yaml, hash: 'sha256:d8da27f99d3313c64d880d07dd5438c4cd1fdb3dafecc52c9fca7e0750dc2bd5'}
+  - {seq: 7, filename: KR4e0136_007.yaml, hash: 'sha256:5d44bdc835c2847841388b0c8afc96d8224fa0b3c474f5fe5ee21287f2a382a0'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4e0136_000.markers.yaml, hash: 'sha256:3abcb3fa164e174b1df0a8a390b1269ad82c9ef5a4aa83c7306e47bf8553a240'}
+  - {seq: 1, role: markers, filename: assets/KR4e0136_001.markers.yaml, hash: 'sha256:9632031eca49d428530ec8e1e1444ed5af4abf4ed49320c22dc95a448628d40a'}
+  - {seq: 2, role: markers, filename: assets/KR4e0136_002.markers.yaml, hash: 'sha256:af6ce799d26afaa05025a3b61440cec7636eca156843d435c851d0540b60a48a'}
+  - {seq: 3, role: markers, filename: assets/KR4e0136_003.markers.yaml, hash: 'sha256:64a40a6a78364512d27d546adcdf383a8eda2584b7a61292d32ba51525555d17'}
+  - {seq: 4, role: markers, filename: assets/KR4e0136_004.markers.yaml, hash: 'sha256:2238d844fe791db059412ba64580a6d5bdb8a4729cd806947750fd5957edeefb'}
+  - {seq: 5, role: markers, filename: assets/KR4e0136_005.markers.yaml, hash: 'sha256:87e91ef8d11023634a3df81378692559a71e03d5c48ea3e4be172c335ac0b59f'}
+  - {seq: 6, role: markers, filename: assets/KR4e0136_006.markers.yaml, hash: 'sha256:ba75433f73248f48fc3c203e44feecda1554b8b4dde9b7fe2f2ec2e580dcd902'}
+  - {seq: 7, role: markers, filename: assets/KR4e0136_007.markers.yaml, hash: 'sha256:0c13b12e5a262c2cf2220a3412b08c9141b739f2c9912f802548768c85705221'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4e0136_WYG_000-1a
+    span:
+    - body
+    - 0
+    - 437
+  label: 御題張吉古城集
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR4e0136_WYG_000-2a
+    span:
+    - body
+    - 437
+    - 752
+  label: 提要
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4e0136_WYG_001-1a
+    span:
+    - body
+    - 0
+    - 8612
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4e0136_WYG_002-1a
+    span:
+    - body
+    - 0
+    - 10866
+  label: 卷二
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4e0136_WYG_003-1a
+    span:
+    - body
+    - 0
+    - 10005
+  label: 卷三
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4e0136_WYG_004-1a
+    span:
+    - body
+    - 0
+    - 24536
+  label: 卷四
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4e0136_WYG_005-1a
+    span:
+    - body
+    - 0
+    - 13823
+  label: 卷五
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4e0136_WYG_006-1a
+    span:
+    - body
+    - 0
+    - 12545
+  label: 卷六
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4e0136_WYG_007-1a
+    span:
+    - body
+    - 0
+    - 10419
+  label: 補遺
+  type: section
+  level: 1
+hash: sha256:0f5b45e3f9aef95aac6f1237702eb5e17dcc81ed3e9b41f4cd9ff9c9c7f1dc6c
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
