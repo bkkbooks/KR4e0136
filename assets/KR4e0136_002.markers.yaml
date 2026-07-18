@@ -26,6 +26,7 @@ markers:
   - {type: line-break, offset: 9, content: '', id: KR4e0136_WYG_002-1a04}
   - {type: indent, offset: 9, content: 　　, id: KR4e0136_krp_002-bkkind5}
   - {type: punctuation, offset: 13, content: (, id: KR4e0136_krp_002-bkkpn1}
+  - {type: voice, offset: 13, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 15, content: /, id: KR4e0136_krp_002-bkkpn2}
   - {type: punctuation, offset: 15, content: ), id: KR4e0136_krp_002-bkkpn3}
   - {type: 'kr:newline', offset: 15, content: '
@@ -547,6 +548,7 @@ markers:
   - {type: line-break, offset: 1709, content: '', id: KR4e0136_WYG_002-7a03}
   - {type: substitution, offset: 1709, original: 欝, replacement: 鬱, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16668}}
   - {type: punctuation, offset: 1716, content: (, id: KR4e0136_krp_002-bkkpn4}
+  - {type: voice, offset: 1716, length: 1, name: note, id: n2}
   - {type: punctuation, offset: 1717, content: /, id: KR4e0136_krp_002-bkkpn5}
   - {type: punctuation, offset: 1717, content: ), id: KR4e0136_krp_002-bkkpn6}
   - {type: indent, offset: 1717, content: 　, id: KR4e0136_krp_002-bkkind53}
@@ -1242,6 +1244,7 @@ markers:
   - {type: line-break, offset: 4023, content: '', id: KR4e0136_WYG_002-15a04}
   - {type: substitution, offset: 4030, original: 粺, replacement: 稗, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-18574}}
   - {type: punctuation, offset: 4033, content: (, id: KR4e0136_krp_002-bkkpn7}
+  - {type: voice, offset: 4033, length: 1, name: note, id: n3}
   - {type: punctuation, offset: 4034, content: /, id: KR4e0136_krp_002-bkkpn8}
   - {type: punctuation, offset: 4034, content: ), id: KR4e0136_krp_002-bkkpn9}
   - {type: 'kr:newline', offset: 4035, content: '
@@ -3268,4 +3271,4 @@ markers:
 
       ', id: KR4e0136_krp_002-bkkkrnewl683}
   back: []
-hash: sha256:bb98a8aeacd4de2aef82fce3826436a9de5470d697e6f1563ae6c142de2785a8
+hash: sha256:30f2f12a2f428171191e6d779dd3901bf5f1dd753ba336fadc2762ecf0c64c5e
